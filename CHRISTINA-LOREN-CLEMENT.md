@@ -29,11 +29,11 @@ Founder of the Loc Nation Dollar (LND)
 
 Biography
 
-Christina Loren Clement is an American author, researcher, entrepreneur, accountant, community advocate, public speaker, cultural preservationist, fashion designer, emergency medical services professional, and founder of the State of Loc Nation Global Public Benefit Corporation (SOLNGPBC), a Georgia public benefit corporation established on July 25, 2022.
+Christina Loren Clement is an American author, LOC Nationite, Jamaican/Maroon decent,  researcher, entrepreneur, accountant, community advocate, public speaker, cultural preservationist, fashion designer, emergency medical services professional, and founder of NJS Hair Care, Dynasty Healing Corporation, Loc Community Association, Leading Grinds Coffee, and the State of Loc Nation Global Public Benefit Corporation (SOLNGPBC),a Georgia public benefit corporation established on July 25, 2022.
 
 She is the mother of three children, two sons and one daughter, and is the sister of two brothers. Throughout her professional career, Clement has worked across multiple disciplines including accounting, business administration, entrepreneurship, public policy, emergency medical services, beauty and wellness, education, fashion, governance research, economic development, cultural preservation, and community leadership.
 
-She is known for her work in constitutional research, reparative justice advocacy, community empowerment, economic development initiatives, public policy reform, and cultural preservation.
+She is known for her work in constitutional research, reparative justice advocacy, community empowerment, economic development initiatives, public policy reform, and cultural preservation leading to her Honorary Doctorate in humanitarianism and her Reverend title.
 
 Public Service and Political Activities
 
