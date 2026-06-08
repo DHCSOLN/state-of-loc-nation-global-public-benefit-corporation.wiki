@@ -9,6 +9,8 @@ HH Empress Queen Christina Clement
 
 Rev. Dr. Christina Clement
 
+CHRISTINA. CLEMENT
+
 Nana Ebana
 
 Queen Mother Divine Emanation
