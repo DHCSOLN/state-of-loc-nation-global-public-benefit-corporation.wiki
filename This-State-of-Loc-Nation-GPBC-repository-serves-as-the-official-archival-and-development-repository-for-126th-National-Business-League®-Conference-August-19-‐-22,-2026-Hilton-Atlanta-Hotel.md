@@ -1,3 +1,5 @@
+
+[August presentation 126 Conference revision(1).pdf](https://github.com/user-attachments/files/29578226/August.presentation.126.Conference.revision.1.pdf)
 # 126th National Business League® Conference Presentation
 
 This State of Loc Nation GPBC repository serves as the official archival and development repository for the presentation prepared for the 126th National Business League® Conference**, held August 19–22, 2026, at the Hilton Atlanta Hotel.
