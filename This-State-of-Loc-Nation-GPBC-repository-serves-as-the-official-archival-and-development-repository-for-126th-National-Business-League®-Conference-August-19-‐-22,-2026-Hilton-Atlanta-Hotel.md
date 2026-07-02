@@ -1,4 +1,4 @@
-
+[Presentation Link](https://docs.google.com/presentation/d/1_TtQdLEzTrj8qqreLNzTl11iqrO6RVwRBF1H-Ef8AgQ/edit?usp=sharing)
 [August presentation 126 Conference revision(1).pdf](https://github.com/user-attachments/files/29578226/August.presentation.126.Conference.revision.1.pdf)
 # 126th National Business League® Conference Presentation
 
