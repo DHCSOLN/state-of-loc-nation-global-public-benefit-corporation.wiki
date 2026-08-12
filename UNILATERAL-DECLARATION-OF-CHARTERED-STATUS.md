@@ -1,3 +1,5 @@
+
+[903070WP0Authe00Box385310B00PUBLIC0.pdf](https://github.com/user-attachments/files/31007608/903070WP0Authe00Box385310B00PUBLIC0.pdf)
 Subject: OFFICIAL NOTIFICATION: REF-2026/MFA/CIRC-001 / UNILATERAL DECLARATION OF CHARTERED STATUS
 Body:[DEPOSIT](https://archive.org/details/unilateral-charter)
 The Department of Diplomatic Affairs of the STATE OF LOC NATION GLOBAL PUBLIC BENEFIT CORPORATION & TRUST (SOLNGPBC) presents its compliments to the Ministry of Foreign Affairs of the Recipient State.
