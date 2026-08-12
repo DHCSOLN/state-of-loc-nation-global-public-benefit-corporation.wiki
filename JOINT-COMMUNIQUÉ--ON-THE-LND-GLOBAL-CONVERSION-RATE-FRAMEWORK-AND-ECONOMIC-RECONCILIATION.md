@@ -1,3 +1,5 @@
+
+[903070WP0Authe00Box385310B00PUBLIC0.pdf](https://github.com/user-attachments/files/31007590/903070WP0Authe00Box385310B00PUBLIC0.pdf)
 # JOINT COMMUNIQUÉ
 
 ## ON THE LND GLOBAL CONVERSION RATE FRAMEWORK AND ECONOMIC RECONCILIATION
@@ -94,6 +96,6 @@ To our Afro and Carribbean Diaspora, 1/4 of your debt in exchange for circulatin
 **Institutional Participation:** [[info@StateofLocNation.com](mailto:info@StateofLocNation.com)](mailto:info@StateofLocNation.com)
 
 ### *Risen Without Permission. Equal in Standing. Collaborative by Choice.*
-
+https://openknowledge.worldbank.org/server/api/core/bitstreams/d3d0b531-1e4b-5966-9d65-6b3bc5c12b44/content
 
 <img width="1024" height="1536" alt="9CE0F808-59AC-4ABD-836B-F4DFD4812398" src="https://github.com/user-attachments/assets/a7db75b3-370f-46fd-bfc6-2abed0acc701" />
